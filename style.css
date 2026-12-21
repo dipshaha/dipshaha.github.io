@@ -93,3 +93,15 @@ b{padding:0}
 #contact{position:static}
 }
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}
+.profile-image {
+    width: 320px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid white;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    justify-self: center;
+    display: block;
+    margin: 20px auto;
+    max-width: 100%;
+}
